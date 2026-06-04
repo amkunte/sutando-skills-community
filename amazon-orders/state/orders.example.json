@@ -1,0 +1,48 @@
+{
+  "last_scan": "2026-01-15T09:00:00-08:00",
+  "since": "2025-12-01",
+  "orders": [
+    {
+      "id": "example-order-2026-01-12",
+      "item": "USB-C charging cable (6 ft, 2-pack)",
+      "channel": "amazon.com",
+      "ordered_date": "2026-01-12",
+      "shipped_date": "2026-01-13",
+      "delivered_date": null,
+      "status": "in_transit",
+      "split_shipment": false,
+      "total_spent": 14.99,
+      "currency": "USD",
+      "notes": "arriving Jan 16",
+      "returns_started_date": null,
+      "refund_issued_date": null
+    },
+    {
+      "id": "example-order-2026-01-05",
+      "item": "Stainless steel water bottle",
+      "channel": "amazon.com",
+      "ordered_date": "2026-01-05",
+      "shipped_date": "2026-01-06",
+      "delivered_date": "2026-01-08",
+      "status": "delivered",
+      "split_shipment": false,
+      "total_spent": 28.50,
+      "currency": "USD",
+      "notes": null,
+      "returns_started_date": null,
+      "refund_issued_date": null
+    }
+  ],
+  "scan_history": [
+    {
+      "date": "2026-01-15",
+      "total": 2,
+      "delivered": 1,
+      "in_transit": 1,
+      "ordered_only": 0,
+      "added": 0,
+      "delivered_since_last": 1,
+      "notes": "example"
+    }
+  ]
+}
