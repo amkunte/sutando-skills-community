@@ -1,0 +1,4 @@
+# Personal financial data — never commit. Example schema is kept.
+state/*
+!state/*.example.json
+!state/.gitkeep

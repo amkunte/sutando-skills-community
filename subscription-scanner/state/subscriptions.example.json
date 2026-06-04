@@ -1,0 +1,43 @@
+{
+  "last_scan": "2026-01-15T09:00:00-08:00",
+  "subscriptions": [
+    {
+      "vendor": "Example Streaming Co",
+      "category": "entertainment",
+      "amount": 15.99,
+      "currency": "USD",
+      "frequency": "monthly",
+      "account": "you@example.com",
+      "last_charged": "2026-01-03",
+      "next_charge": "2026-02-03",
+      "status": "active",
+      "source_sender": "billing@example-streaming.com",
+      "notes": "renews monthly"
+    },
+    {
+      "vendor": "Example Cloud Storage",
+      "category": "software",
+      "amount": 99.00,
+      "currency": "USD",
+      "frequency": "annual",
+      "account": "you@example.com",
+      "last_charged": "2025-11-20",
+      "next_charge": "2026-11-20",
+      "status": "active",
+      "source_sender": "receipts@example-cloud.com",
+      "notes": null
+    }
+  ],
+  "scan_history": [
+    {
+      "date": "2026-01-15",
+      "active_count": 2,
+      "uncertain_count": 0,
+      "cancelled_count": 0,
+      "added": 0,
+      "removed": 0,
+      "amount_changed": 0,
+      "notes": "example"
+    }
+  ]
+}
